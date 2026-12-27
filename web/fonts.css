@@ -1,18 +1,18 @@
-@font-face{font-family:"Neraveld";font-weight:900;font-style:normal;font-display:swap;src:url("Neraveld-Black.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:900;font-style:italic;font-display:swap;src:url("Neraveld-BlackItalic.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:700;font-style:normal;font-display:swap;src:url("Neraveld-Bold.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:700;font-style:italic;font-display:swap;src:url("Neraveld-BoldItalic.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:800;font-style:normal;font-display:swap;src:url("Neraveld-ExtraBold.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:800;font-style:italic;font-display:swap;src:url("Neraveld-ExtraBoldItalic.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:200;font-style:normal;font-display:swap;src:url("Neraveld-ExtraLight.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:200;font-style:italic;font-display:swap;src:url("Neraveld-ExtraLightItalic.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:400;font-style:italic;font-display:swap;src:url("Neraveld-Italic.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:300;font-style:normal;font-display:swap;src:url("Neraveld-Light.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:300;font-style:italic;font-display:swap;src:url("Neraveld-LightItalic.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:500;font-style:normal;font-display:swap;src:url("Neraveld-Medium.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:500;font-style:italic;font-display:swap;src:url("Neraveld-MediumItalic.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:400;font-style:normal;font-display:swap;src:url("Neraveld-Regular.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:600;font-style:normal;font-display:swap;src:url("Neraveld-SemiBold.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:600;font-style:italic;font-display:swap;src:url("Neraveld-SemiBoldItalic.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:100;font-style:normal;font-display:swap;src:url("Neraveld-Thin.woff2") format("woff2")}
-@font-face{font-family:"Neraveld";font-weight:100;font-style:italic;font-display:swap;src:url("Neraveld-ThinItalic.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:900;font-style:normal;font-display:swap;src:url("SereniaVinci-Black.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:900;font-style:italic;font-display:swap;src:url("SereniaVinci-BlackItalic.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:700;font-style:normal;font-display:swap;src:url("SereniaVinci-Bold.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:700;font-style:italic;font-display:swap;src:url("SereniaVinci-BoldItalic.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:800;font-style:normal;font-display:swap;src:url("SereniaVinci-ExtraBold.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:800;font-style:italic;font-display:swap;src:url("SereniaVinci-ExtraBoldItalic.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:200;font-style:normal;font-display:swap;src:url("SereniaVinci-ExtraLight.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:200;font-style:italic;font-display:swap;src:url("SereniaVinci-ExtraLightItalic.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:400;font-style:italic;font-display:swap;src:url("SereniaVinci-Italic.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:300;font-style:normal;font-display:swap;src:url("SereniaVinci-Light.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:300;font-style:italic;font-display:swap;src:url("SereniaVinci-LightItalic.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:500;font-style:normal;font-display:swap;src:url("SereniaVinci-Medium.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:500;font-style:italic;font-display:swap;src:url("SereniaVinci-MediumItalic.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:400;font-style:normal;font-display:swap;src:url("SereniaVinci-Regular.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:600;font-style:normal;font-display:swap;src:url("SereniaVinci-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:600;font-style:italic;font-display:swap;src:url("SereniaVinci-SemiBoldItalic.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:100;font-style:normal;font-display:swap;src:url("SereniaVinci-Thin.woff2") format("woff2")}
+@font-face{font-family:"Serenia Vinci";font-weight:100;font-style:italic;font-display:swap;src:url("SereniaVinci-ThinItalic.woff2") format("woff2")}

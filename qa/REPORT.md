@@ -1,11 +1,11 @@
-# Neraveld quality review
+# Serenia Vinci quality review
 
-Static version 1.000 · 18 styles · 27 December 2026
+Static version 1.001 · 18 styles · 27 December 2026
 
 | Google Fonts profile | PASS | WARN | INFO | SKIP | FAIL | ERROR | FATAL |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | FontBakery 1.1.0 | 1914 | 79 | 109 | 1857 | 0 | 0 | 0 |
-| Fontspector 1.9.3 | 1760 | 144 | 206 | 1046 | 0 | 0 | 0 |
+| Fontspector 1.9.3 | 1758 | 146 | 206 | 1046 | 0 | 0 | 0 |
 
 Counts represent individual check results. Both runs used --skip-network on the entire static family. Inapplicable and network-dependent checks are recorded as skipped, including checks dependent on downstream metadata. Upstream acceptance and trademark availability are separate matters.
 
@@ -16,6 +16,7 @@ Counts represent individual check results. Both runs used --skip-network on the 
 - googlefonts/glyphsets/shape_languages
 - googlefonts/metadata/unreachable_subsetting
 - googlefonts/vendor_id
+- name/family_and_style_max_length
 - outline_jaggy_segments
 
 MCVI is a project-specific four-character vendor code. It is not asserted to be registered with Microsoft. The subsetting report depends on downstream metadata. Inspect auxiliary characters before promising full language coverage. Decomposed carons require visual review. Compare contour-count recommendations with intentional design details. Inspect any residual outline warnings in the two JSON reports before tagging a release.

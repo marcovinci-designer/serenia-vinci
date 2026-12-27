@@ -1,14 +1,14 @@
-# Neraveld
+# Serenia Vinci
 
-Neraveld is a typeface by Marco Vinci. A serif family for editorial typography, with open counters, a rising crossbar on the e and a short-tailed Q. It supports the Google Fonts Latin Core character set, including combining accents and language-specific punctuation.
+Serenia Vinci is a typeface by Marco Vinci. A serif family for editorial typography, with open counters, a rising crossbar on the e and a short-tailed Q. It supports the Google Fonts Latin Core character set, including combining accents and language-specific punctuation.
 
-[Marco Vinci](https://marcovinci.net) · Version 1.000 · SIL Open Font License 1.1
+[Marco Vinci](https://marcovinci.net) · Version 1.001 · SIL Open Font License 1.1
 
-![Neraveld specimen](fonts/neraveld/article/specimen.svg)
+![Serenia Vinci specimen](fonts/sereniavinci/article/specimen.svg)
 
 ## Using the family
 
-The [TrueType files](fonts/neraveld) install individually. Remove earlier development builds before installing an update. Open [the specimen](Specimen.pdf) for a complete Regular glyph chart and weight comparisons. Download this repository and open web/index.html locally to test the WOFF2 fonts.
+The [TrueType files](fonts/sereniavinci) install individually. Remove earlier development builds before installing an update. Open [the specimen](Specimen.pdf) for a complete Regular glyph chart and weight comparisons. Download this repository and open web/index.html locally to test the WOFF2 fonts.
 
 The 18 static styles are Black, BlackItalic, Bold, BoldItalic, ExtraBold, ExtraBoldItalic, ExtraLight, ExtraLightItalic, Italic, Light, LightItalic, Medium, MediumItalic, Regular, SemiBold, SemiBoldItalic, Thin, ThinItalic.
 
@@ -38,14 +38,14 @@ The build uses fontmake and the pathops backend, adjusts outlines and metrics, a
 See [qa/REPORT.md](qa/REPORT.md). To repeat the full local profiles, use a separate environment with FontBakery 1.1.0 and the Fontspector 1.9.3 executable on PATH.
 
 ```sh
-fontbakery check-googlefonts --skip-network --json qa/fontbakery.json fonts/neraveld/*.ttf
-fontspector -p googlefonts --skip-network --json qa/fontspector.json fonts/neraveld/*.ttf
+fontbakery check-googlefonts --skip-network --json qa/fontbakery.json fonts/sereniavinci/*.ttf
+fontspector -p googlefonts --skip-network --json qa/fontspector.json fonts/sereniavinci/*.ttf
 ```
 
 Before submitting upstream, repeat both checks with network access. The descriptive text for the repository is kept at the root. The Google Fonts family folder contains the article and specimen. These files are a submission candidate. Google Fonts has not reviewed or accepted this release.
 
 ## License
 
-Copyright 2026 The Neraveld Project Authors (https://marcovinci.net)
+Copyright 2026 The Serenia Vinci Project Authors (https://marcovinci.net)
 
 The font software is distributed under the [SIL Open Font License 1.1](OFL.txt). Include the license when redistributing the font software.
