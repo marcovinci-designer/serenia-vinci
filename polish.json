@@ -1,0 +1,20 @@
+{
+  "Neraveld-Black": [
+    "c_t"
+  ],
+  "Neraveld-ExtraBold": [
+    "c_t"
+  ],
+  "Neraveld-Light": [
+    "f_f_i",
+    "f_i"
+  ],
+  "Neraveld-LightItalic": [
+    "f_f_i",
+    "f_i"
+  ],
+  "Neraveld-MediumItalic": [
+    "f_f_i",
+    "uni0146"
+  ]
+}

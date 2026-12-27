@@ -1,11 +1,51 @@
 # Neraveld
 
-**Neraveld** è una famiglia di caratteri disegnata da **Marco Vinci** e pubblicata con licenza **SIL Open Font License 1.1 (OFL)**. Il testo completo della licenza è nel file [`OFL.txt`](OFL.txt).
+Neraveld is a typeface by Marco Vinci. A serif family for editorial typography, with open counters, a rising crossbar on the e and a short-tailed Q. It supports the Google Fonts Latin Core character set, including combining accents and language-specific punctuation.
 
-## Download — versione 1.0.0
+[Marco Vinci](https://marcovinci.net) · Version 1.000 · SIL Open Font License 1.1
 
-La [release v1.0.0](https://github.com/marcovinci-designer/neraveld/releases/tag/v1.0.0) allega `Neraveld-1.000.zip`, il pacchetto della sola famiglia Neraveld con i formati TTF (installazione desktop) e WOFF2 (uso su siti web).
+![Neraveld specimen](fonts/neraveld/article/specimen.svg)
 
-## Licenza
+## Using the family
 
-Copyright 2026 Marco Vinci. Questo font è concesso in licenza con la SIL Open Font License, Versione 1.1. Vedere [`OFL.txt`](OFL.txt).
+The [TrueType files](fonts/neraveld) install individually. Remove earlier development builds before installing an update. Open [the specimen](Specimen.pdf) for a complete Regular glyph chart and weight comparisons. Download this repository and open web/index.html locally to test the WOFF2 fonts.
+
+The 18 static styles are Black, BlackItalic, Bold, BoldItalic, ExtraBold, ExtraBoldItalic, ExtraLight, ExtraLightItalic, Italic, Light, LightItalic, Medium, MediumItalic, Regular, SemiBold, SemiBoldItalic, Thin, ThinItalic.
+
+Each style has 380 glyphs and 371 Unicode mappings. The first stylistic set changes a, g and R. Standard ligatures include fi, fl, ff, ffi and ffl. Discretionary ligatures include ct, st, Th, tt. Mark positioning supports separate accents above and below letters. See [Glyphs.csv](Glyphs.csv) for the actual inventory.
+
+## Editing the sources
+
+Each master in sources/ is a compressed UFO 3 project. Open the UFOZ directly in a compatible editor or extract its internal .ufo directory. Preserve the feature file and anchors. Repack with the .ufo folder at the archive root when editing externally. The JSON file polish.json selects individual outlines for the final contour pass in build.py.
+
+## Rebuilding
+
+Tested with CPython 3.12 on Linux x86-64. From the repository root, create a fresh virtual environment and run the following commands.
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python build.py
+python verify.py
+python web.py
+```
+
+The build uses fontmake and the pathops backend, adjusts outlines and metrics, adds STAT information and applies ttfautohint and gftools. Timestamps are fixed. To compare a rebuild with the checked-in binaries, use git diff --exit-code -- fonts. The verification script checks Unicode coverage, shaping, ligatures, marks and OpenType Sanitizer. Binary hashes are in qa/verification.csv.
+
+## Quality review
+
+See [qa/REPORT.md](qa/REPORT.md). To repeat the full local profiles, use a separate environment with FontBakery 1.1.0 and the Fontspector 1.9.3 executable on PATH.
+
+```sh
+fontbakery check-googlefonts --skip-network --json qa/fontbakery.json fonts/neraveld/*.ttf
+fontspector -p googlefonts --skip-network --json qa/fontspector.json fonts/neraveld/*.ttf
+```
+
+Before submitting upstream, repeat both checks with network access. The descriptive text for the repository is kept at the root. The Google Fonts family folder contains the article and specimen. These files are a submission candidate. Google Fonts has not reviewed or accepted this release.
+
+## License
+
+Copyright 2026 The Neraveld Project Authors (https://marcovinci.net)
+
+The font software is distributed under the [SIL Open Font License 1.1](OFL.txt). Include the license when redistributing the font software.
